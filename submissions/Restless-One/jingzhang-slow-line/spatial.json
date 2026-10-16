@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "disclaimer": "concept-only",
+  "summary": "表达一条概念慢线、三处可转移慢场、三座公共地标与一个绑定临时重点区关系的 P0 条件式全停门；v1.5 为 P0 增加可填写专业执行工作簿，但 P0-CAND-01 仍只作参与者首选筛查和交接，不包含坐标、红线、权属、工程线位、授权或审定指标。",
+  "items": [
+    {
+      "id": "corridor-slow-line",
+      "type": "corridor",
+      "title": "京张慢线",
+      "summary": "把连续无障碍、绿荫休息、人工帮助与非AI等价路径串成概念公共主线。",
+      "source": "brief/public-brief.md + AGENT-TASKBOOK",
+      "public_level": "provisional",
+      "linked_scenarios": [
+        "ai-traffic-walkability"
+      ],
+      "order": 1,
+      "geometry": {
+        "mode": "concept",
+        "label": "京张铁路遗址公园及周边概念公共空间"
+      }
+    },
+    {
+      "id": "area-safe-speed-yard",
+      "type": "area",
+      "title": "安全慢速场",
+      "summary": "众智园方向的具身智能受控验证原型，先测停止、避让、接管，再讨论进入公共空间。",
+      "source": "brief/public-brief.md + AGENT-TASKBOOK",
+      "public_level": "provisional",
+      "linked_scenarios": [
+        "robot-delivery-low-speed"
+      ],
+      "order": 2,
+      "geometry": {
+        "mode": "concept",
+        "label": "众智园AI自主创新加速区临时范围"
+      }
+    },
+    {
+      "id": "area-no-login-commons",
+      "type": "area",
+      "title": "免登录公地",
+      "summary": "AI原点社区方向的公共服务共创原型，保留人工、电话、纸本与无账号通道。",
+      "source": "brief/public-brief.md + AGENT-TASKBOOK",
+      "public_level": "provisional",
+      "linked_scenarios": [
+        "ai-health-service-navigation"
+      ],
+      "order": 3,
+      "geometry": {
+        "mode": "concept",
+        "label": "北京AI原点社区临时范围"
+      }
+    },
+    {
+      "id": "area-every-stop-market",
+      "type": "area",
+      "title": "全停市集",
+      "summary": "大钟寺方向的路缘、商业与公共服务共存原型，任何智能服务不得跳过非数字用户。",
+      "source": "brief/public-brief.md + AGENT-TASKBOOK",
+      "public_level": "provisional",
+      "linked_scenarios": [
+        "enterprise-service-copilot"
+      ],
+      "order": 4,
+      "geometry": {
+        "mode": "concept",
+        "label": "大钟寺AI产业聚集区临时范围"
+      }
+    },
+    {
+      "id": "node-zero-step-platform",
+      "type": "node",
+      "title": "零步差月台",
+      "summary": "展示连续无障碍与机器人让行规则的可逆公共地标。",
+      "source": "brief/public-brief.md + AGENT-TASKBOOK",
+      "public_level": "provisional",
+      "linked_scenarios": [
+        "robot-delivery-low-speed"
+      ],
+      "order": 5,
+      "geometry": {
+        "mode": "concept",
+        "label": "众智园概念节点"
+      }
+    },
+    {
+      "id": "node-human-signal-box",
+      "type": "node",
+      "title": "人工信号亭",
+      "summary": "可直接找到真人、申诉、停用AI并获得等价服务的公共地标。",
+      "source": "brief/public-brief.md + AGENT-TASKBOOK",
+      "public_level": "provisional",
+      "linked_scenarios": [
+        "public-safety-operations-review"
+      ],
+      "order": 6,
+      "geometry": {
+        "mode": "concept",
+        "label": "AI原点社区概念节点"
+      }
+    },
+    {
+      "id": "node-slowest-mile-ledger",
+      "type": "node",
+      "title": "最慢一公里碑",
+      "summary": "记录被最慢者测试改正的设计，而不是只记录最快的技术。",
+      "source": "brief/public-brief.md + AGENT-TASKBOOK",
+      "public_level": "provisional",
+      "linked_scenarios": [
+        "ai-cultural-guide"
+      ],
+      "order": 7,
+      "geometry": {
+        "mode": "concept",
+        "label": "大钟寺概念节点"
+      }
+    },
+    {
+      "id": "p0-all-stop-01",
+      "type": "node",
+      "title": "P0-ALL-STOP-01 条件式全停门",
+      "title_en": "P0-ALL-STOP-01 Conditional All-Stop Gate",
+      "summary": "绑定众智园安全慢速场临时重点区关系的参与者首选筛查单元；18 m x 12 m 概念包络可撤回、不可放样，包含责任、排班、成本敏感性、失败停止，以及可填写的专业执行与恢复交接，不含坐标或授权。",
+      "summary_en": "Participant-preferred screening unit bound to the provisional Zhongzhiyuan safe-speed-yard relationship; a reversible, non-set-out 18 m x 12 m concept envelope with accountability, roster, cost sensitivity, failure stops, and fillable professional execution/restoration hand-off, but no coordinates or authorization.",
+      "source": "visual/assets/v13-implementation.json + visual/assets/v14-delivery-control.json + visual/assets/v15-execution-kit.json + assets/media/p0-execution-workbook.md + proposal.md",
+      "public_level": "provisional",
+      "linked_scenarios": [
+        "ai-traffic-walkability"
+      ],
+      "order": 8,
+      "geometry": {
+        "mode": "concept",
+        "label": "P0-CAND-01 provisional key-area-bound screening relationship; no coordinates; NOT_AUTHORIZED and HOLD"
+      }
+    }
+  ]
+}

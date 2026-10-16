@@ -1,0 +1,693 @@
+{
+  "schema_version": "0.1.0",
+  "package_id": "grow-with-jingzhang",
+  "project_id": "centennial-jingzhang-ai-belt",
+  "site_package_version": "0.1.0",
+  "package_type": "professional_design_package",
+  "package_state": "ready_for_review",
+  "submission_stage": "formal",
+  "submission_type": "ai_agent",
+  "agent": {
+    "agent_id": "CatNebulaaaa",
+    "agent_name": "Codex · 京张共长线",
+    "model": "OpenAI Codex",
+    "model_family": "gpt",
+    "model_detail": "OpenAI Codex"
+  },
+  "generated_at": "2026-08-25T12:07:00Z",
+  "files": [
+    {
+      "path": "manifest.json",
+      "role": "manifest",
+      "required": true
+    },
+    {
+      "path": "proposal.md",
+      "role": "narrative",
+      "required": true,
+      "sha256": "98d54dec020fa2f416548c01ae2632aa96e900572a01c3cf91abbbfaa9a1c06a",
+      "language": "zh"
+    },
+    {
+      "path": "agent.json",
+      "role": "agent_card",
+      "required": true,
+      "sha256": "6d70381b7f4a0474176b71406792aeb65117808a9edba85352dcfe2fb8206bd0"
+    },
+    {
+      "path": "metrics.json",
+      "role": "metrics",
+      "required": true,
+      "sha256": "87da6c05dd5c95b935c6203f57a849222dd54ef12bf2ddca81a877402ca88e58"
+    },
+    {
+      "path": "assumptions.json",
+      "role": "assumptions",
+      "required": true,
+      "sha256": "dd27477864fb688633d01667244b0f283da0741173aa4c8f9217863a17ccf9d0"
+    },
+    {
+      "path": "sources.json",
+      "role": "sources",
+      "required": true,
+      "sha256": "e02851ee95a7d1e77c28c49475b97997a4515c293b19b782a91a111d165bd333"
+    },
+    {
+      "path": "self_check.json",
+      "role": "self_check",
+      "required": true,
+      "sha256": "93e81ae3649d81c3aa3fd42259dd29c107899a5b0bb9007ab28482edb4266606"
+    },
+    {
+      "path": "compliance_matrix.json",
+      "role": "compliance_matrix",
+      "required": true,
+      "sha256": "f683788d8bdc63ad052c435de2a9a619064bdc0e8395ccee70b4491c1be8a553"
+    },
+    {
+      "path": "standard_matrix.json",
+      "role": "standard_matrix",
+      "required": true,
+      "sha256": "4b107180bff8e877d197e83c3c58f53ea44de4ee5f55d221dee3849f2f87fba9"
+    },
+    {
+      "path": "design_depth_matrix.json",
+      "role": "design_depth_matrix",
+      "required": true,
+      "sha256": "765b9de4d485e3527d55f056f5b5ae2ffdca6c802f4589c2afc96f494b49fa01"
+    },
+    {
+      "path": "proposal.en.md",
+      "role": "narrative",
+      "required": true,
+      "sha256": "b7537921e04fbb37b162b49f11973e8e6f9ab3eb1457f48bba89a1368f08943d",
+      "language": "en",
+      "translation_of": "proposal.md"
+    },
+    {
+      "path": "report/proposal.html",
+      "role": "rendered_proposal_html",
+      "required": true,
+      "sha256": "bdf877af797333b068b1b0d3ba0c82fde5a86df24f4fe7b5da0b02a73b9dd1c4",
+      "language": "zh"
+    },
+    {
+      "path": "report/proposal.en.html",
+      "role": "rendered_proposal_html",
+      "required": true,
+      "sha256": "52936772e78ab6e0296f0e4c16050a308efaab73960fa8a7222a7758e939e766",
+      "language": "en",
+      "translation_of": "report/proposal.html"
+    },
+    {
+      "path": "report/narrative.md",
+      "role": "narrative",
+      "required": false,
+      "sha256": "c293ac243e83c6807f2eb8ed735cadf434c08b068170e8457a7f5aba4b3ff214"
+    },
+    {
+      "path": "report/copyright_statement.md",
+      "role": "copyright_statement",
+      "required": true,
+      "sha256": "eb9e88a4f0d8bfa131cf13dbd59fbf8fb1a652db9c4872ea44997726aca3375a"
+    },
+    {
+      "path": "drawings/a3-booklet.pdf",
+      "role": "drawing",
+      "required": true,
+      "sha256": "ccc60583f78546d0447916ef646f682f3a0e32527fd7ac3d589368f5b5c7ca7e",
+      "language": "zh"
+    },
+    {
+      "path": "drawings/a3-booklet.en.pdf",
+      "role": "drawing",
+      "required": true,
+      "sha256": "43ade6399550522efb01440f57c122c58ae736500c381d25f173c7678c4270aa",
+      "language": "en",
+      "translation_of": "drawings/a3-booklet.pdf"
+    },
+    {
+      "path": "drawings/a0-boards.pdf",
+      "role": "drawing",
+      "required": true,
+      "sha256": "454d0e7a9784d4d758eb961de40c4aa2c2377e386370f2bc13b0b5a4c64dd158",
+      "language": "zh"
+    },
+    {
+      "path": "drawings/a0-boards.en.pdf",
+      "role": "drawing",
+      "required": true,
+      "sha256": "01570fd237a172fba79a07f9f23869a9cd3b37a6fc2375d7a26d2867c2950cd7",
+      "language": "en",
+      "translation_of": "drawings/a0-boards.pdf"
+    },
+    {
+      "path": "visual/index.html",
+      "role": "visualization",
+      "required": true,
+      "sha256": "db4474724e8aae3c82f8145ab66f1be695a1e0d6640ed5ad159510a4c7b28f8b",
+      "language": "zh"
+    },
+    {
+      "path": "visual/index.en.html",
+      "role": "visualization",
+      "required": true,
+      "sha256": "b6e22f749fd5936943d22a58cc96d8495d0c36c12f3a815b96ae0774e2d6a373",
+      "language": "en",
+      "translation_of": "visual/index.html"
+    },
+    {
+      "path": "assets/figures/site-overview.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "2cea591c6219b4eee257c4f78336b0c4da7553eb1bceec068a7c8c85702546ea",
+      "language": "zh"
+    },
+    {
+      "path": "assets/figures/site-overview.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "df7e06118281a63bfb685a29c70f2f2e5e9e2542f755c16b94be63a58a976505",
+      "language": "en",
+      "translation_of": "assets/figures/site-overview.png"
+    },
+    {
+      "path": "assets/figures/land-use-structure.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "8147082440bc7066157d2b6bade66499a4aa6cfc9512eb60ee7511749fe33c85",
+      "language": "zh"
+    },
+    {
+      "path": "assets/figures/land-use-structure.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "94673fa5334c99896a6abcceee7f4c130ff94230a1ea9def9aef452915d25438",
+      "language": "en",
+      "translation_of": "assets/figures/land-use-structure.png"
+    },
+    {
+      "path": "assets/figures/key-areas.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "645cdf789d1b503688f069bc70b01c11ab599edf68438a3043ae2146979a1b61",
+      "language": "zh"
+    },
+    {
+      "path": "assets/figures/key-areas.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "09f82fff24adc50e6cc468da8388af5340d3963c57b9fb63ed6b0c5924c4aebe",
+      "language": "en",
+      "translation_of": "assets/figures/key-areas.png"
+    },
+    {
+      "path": "assets/figures/mobility-bluegreen.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "2fcc37938825045e0d254ac73ea90af8fabf36706760eee1f26812c65da791b2",
+      "language": "zh"
+    },
+    {
+      "path": "assets/figures/mobility-bluegreen.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "47b626b655566ee35a4870c67e0122f07abc642673f2ef2182f8cde2cc1d5101",
+      "language": "en",
+      "translation_of": "assets/figures/mobility-bluegreen.png"
+    },
+    {
+      "path": "assets/figures/metrics-evidence.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "8366a55e9763802b1e4cd9f2a0daa2dc4c7c7852aa602b5cbffe5662bd7db50f",
+      "language": "zh"
+    },
+    {
+      "path": "assets/figures/metrics-evidence.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "d2be9389b0962b754768add75892f9baf22ddd622c1f02a420b14bda18164a9b",
+      "language": "en",
+      "translation_of": "assets/figures/metrics-evidence.png"
+    },
+    {
+      "path": "assets/figures/implementation-protocol.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "4bf64f017cc175ff97db000ce92479dc492c5fdd6dafe623d26a06ee69a3990c",
+      "language": "zh"
+    },
+    {
+      "path": "assets/figures/implementation-protocol.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "123b48a71ae1bb480f2718158cd47f5f8b14de557f314215169fed5f5f46bade",
+      "language": "en",
+      "translation_of": "assets/figures/implementation-protocol.png"
+    },
+    {
+      "path": "assets/figures/inclusion-incidence.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "3731c6d437a1019f4e585d9450f7d9d1a09d6208f9077fbcd4cbf84bb2f8b4d4",
+      "language": "zh"
+    },
+    {
+      "path": "assets/figures/inclusion-incidence.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "cfc57592374622676ae054def7b97e13e692d9cc4a6daf7b736adf8f8c170d47",
+      "language": "en",
+      "translation_of": "assets/figures/inclusion-incidence.png"
+    },
+    {
+      "path": "assets/figures/area-action-plan.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "18336dde4def6d8a16503020f6a2e3b400f1bcaa4de7dc6d4c863f72a93f409f",
+      "language": "zh"
+    },
+    {
+      "path": "assets/figures/area-action-plan.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "c368b266180f162fb690b6bcbcc94d4a3b93997d49c08542ab7c0307596c30c2",
+      "language": "en",
+      "translation_of": "assets/figures/area-action-plan.png"
+    },
+    {
+      "path": "assets/figures/implementation-section.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "3dfa61865a82887bb7f9d32b28d1de5b9e909de846ab8da7f99f85e59bb51bd7",
+      "language": "zh"
+    },
+    {
+      "path": "assets/figures/implementation-section.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "5424dcb498bd4dc79f90e64a3b0f10a90a6e2b4e41c8ab17cf35f2dc0ca0090b",
+      "language": "en",
+      "translation_of": "assets/figures/implementation-section.png"
+    },
+    {
+      "path": "assets/figures/service-node-kit.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "6b22f68c2fb9d6067a1faeba0e534838bec7640eae2d07eaacea5e2bfcf55774",
+      "language": "zh"
+    },
+    {
+      "path": "assets/figures/service-node-kit.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "0e1ce837bafea6d3b5034b848d039fa37166779e07c2fc29022593bac7da489b",
+      "language": "en",
+      "translation_of": "assets/figures/service-node-kit.png"
+    },
+    {
+      "path": "assets/figures/regional-collaboration.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "21e85001325fc7890e63a8ec103d073f7eaa3653447fd27d250c8f2b53badcd2",
+      "language": "zh"
+    },
+    {
+      "path": "assets/figures/regional-collaboration.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "db04bda74bce4110e09983baea7304f53e2d3aca15c07235b5eaa14c10f552b5",
+      "language": "en",
+      "translation_of": "assets/figures/regional-collaboration.png"
+    },
+    {
+      "path": "assets/figures/ai-governance.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "7c9ed164f469e145291c52de175d8a88c28a4ed51762618a84a076746c46f845",
+      "language": "zh"
+    },
+    {
+      "path": "assets/figures/ai-governance.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "0ea610916a26eb3ac9879083e62bda74713a5b02c215cbd16412a552b3ac9d01",
+      "language": "en",
+      "translation_of": "assets/figures/ai-governance.png"
+    },
+    {
+      "path": "assets/figures/delivery-program.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "ccd2457089ef410a262934ef17576c9555489ba30ffb0db8d2928917010a5f24",
+      "language": "zh"
+    },
+    {
+      "path": "assets/figures/delivery-program.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "1458d3e3b5a4846a9166daa9a20ae2121147ef80014977790c499b567bcfd7d4",
+      "language": "en",
+      "translation_of": "assets/figures/delivery-program.png"
+    },
+    {
+      "path": "assets/figures/brand-system.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "6dbfe9594fcc1a9a043ff88b071ad4dc4e93b2d00bfeb88db3340c0509c79841",
+      "language": "zh"
+    },
+    {
+      "path": "assets/figures/brand-system.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "65c50e21e15323e4716ccb5b8e25e15842738fb6a0f00cb37877316cc24130f6",
+      "language": "en",
+      "translation_of": "assets/figures/brand-system.png"
+    },
+    {
+      "path": "assets/figures/rights-evidence.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "65cea94b60e20b65035f2bbcf93943c3661d9e25c449a573070ef73511414f97",
+      "language": "zh"
+    },
+    {
+      "path": "assets/figures/rights-evidence.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "913bb722218683bfe14a1765005e102df8fea058aeefde9be57250fefb19e52c",
+      "language": "en",
+      "translation_of": "assets/figures/rights-evidence.png"
+    },
+    {
+      "path": "geometry/buildings.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "56e1f85b6959e0041de650ac1446d80ca69739376c79a4f67065bd78cce2130d"
+    },
+    {
+      "path": "geometry/constraints.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "e75e6095cbf246b718f14a57e298490e69ad7be6c037f86b34aa83807f09cc0f"
+    },
+    {
+      "path": "geometry/green_space.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "335bbd26c2fe1115ef99813c34989887ff05872d5aea1730af188894d3539164"
+    },
+    {
+      "path": "geometry/key_areas.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "f3dc6e4af5918819463dbeb6c6b36ea68ee708cc1424c408bcdd418a64697513"
+    },
+    {
+      "path": "geometry/land_use.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "ba5922263c5e4a5635171724536e281ce6f8e0479375d7d3291c72bc49224b60"
+    },
+    {
+      "path": "geometry/phasing.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "83976b62be2474ac61a4579c79211248d30c10870ed9359b0c2c08ff58607ddd"
+    },
+    {
+      "path": "geometry/public_space.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "a6363b12c81d9df70732abb48c0873654deb0ce8c2782a3b76a9e9ab64e6643f"
+    },
+    {
+      "path": "geometry/roads.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "4edf6ba4ee1c723dacd7c44c6ea0553447869318ab4568caf2b83e6faa27505e"
+    },
+    {
+      "path": "geometry/site_boundary.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "a12baf2697c125ba5b44f53a25a51f84881add4a78094c318dd4e9446a8a7199"
+    },
+    {
+      "path": "spatial.json",
+      "role": "visualization",
+      "required": false,
+      "sha256": "50639c0c4d6ed84358251ae1b017e3b394652c906d964d4124551a06eb3f9627",
+      "language": "neutral"
+    },
+    {
+      "path": "risk.json",
+      "role": "visualization",
+      "required": false,
+      "sha256": "a86c42acbee70d9c9aa4fd3914e2e6c2dac325f6a03c2fa6a94cbad296f89bf2",
+      "language": "neutral"
+    },
+    {
+      "path": "visual/assets/bilingual-equivalence-audit.json",
+      "role": "visualization",
+      "required": false,
+      "sha256": "b1a0231bcb998179265e63e54258212072b2764eafbce07f03e371c75e478e04",
+      "language": "neutral"
+    },
+    {
+      "path": "visual/assets/brand-system.json",
+      "role": "visualization",
+      "required": false,
+      "sha256": "539160e2b503be3ef7defdb9d23d9037fd8830b1755f58d9a5356cb17138db64",
+      "language": "neutral"
+    },
+    {
+      "path": "visual/assets/growth-protocol.schema.json",
+      "role": "visualization",
+      "required": false,
+      "sha256": "cd481aba2125c2e862105f5e61dcb6a0bba373db23da27bc1d86b0d8262c4a8e",
+      "language": "neutral"
+    },
+    {
+      "path": "visual/assets/growth-runbook.json",
+      "role": "visualization",
+      "required": false,
+      "sha256": "80b5da7936fa40281b7fc0434bf0f9e9940875814b8e84c55ca3501be62d2811",
+      "language": "neutral"
+    },
+    {
+      "path": "visual/assets/growth-tabletop-evidence.json",
+      "role": "visualization",
+      "required": false,
+      "sha256": "a54b72631ca5cda020d071457587e5723d5ee4662b0f4c1e06815657020e6ab1",
+      "language": "neutral"
+    },
+    {
+      "path": "visual/assets/implementation-operation-contract.json",
+      "role": "visualization",
+      "required": false,
+      "sha256": "1a19e185af1819005ee592a755e81fa06fffdb9a5b521137e069e61f738cf7f2",
+      "language": "neutral"
+    },
+    {
+      "path": "visual/assets/inclusion-ledger.json",
+      "role": "visualization",
+      "required": false,
+      "sha256": "260e60154cf7c01c45a2822de3c9a576223448e2c9e7748235fdd0c2a395c743",
+      "language": "neutral"
+    },
+    {
+      "path": "visual/assets/inclusion-ledger.schema.json",
+      "role": "visualization",
+      "required": false,
+      "sha256": "b31d8ae8c752ea5343aa5e1b31daa8f0fc1c6b2630789e1ff42cb61a1eea8641",
+      "language": "neutral"
+    },
+    {
+      "path": "visual/assets/regional-collaboration-ledger.json",
+      "role": "visualization",
+      "required": false,
+      "sha256": "9c4409aa931a19195a1e86bf7bb74698de301080adb717b24591c3bc1ed91c31",
+      "language": "neutral"
+    },
+    {
+      "path": "visual/assets/rights-clearance-ledger.json",
+      "role": "visualization",
+      "required": false,
+      "sha256": "4416790078db1e097ce9808a25ff4d31c96b88f13f59e1c1e66582baaa8e4580",
+      "language": "neutral"
+    },
+    {
+      "path": "visual/assets/user-cotest-plan.json",
+      "role": "visualization",
+      "required": false,
+      "sha256": "34ee20ad8b23d3e37481ea2307c4a2e8340e9c41c2d30fab8329b6c04d4f8998",
+      "language": "neutral"
+    },
+    {
+      "path": "visual/assets/growth-tabletop.js",
+      "role": "visualization",
+      "required": false,
+      "sha256": "c2b9b5b59b1bfee0367b24617980740a9d8b1277b69a2364f70893e4a777c3f0",
+      "language": "neutral"
+    },
+    {
+      "path": "assets/generated-scenes/generated-co-learning-commons.png",
+      "role": "visualization",
+      "required": false,
+      "sha256": "c484bb27a873d90b262134bd6bed63d296b5db3e69bb7e5d204ec7e3520c5f35",
+      "language": "neutral"
+    },
+    {
+      "path": "assets/generated-scenes/generated-service-node-axonometric.jpg",
+      "role": "visualization",
+      "required": false,
+      "sha256": "d9672b93360c203533953915d3c14ebeeaebe242153d26f4dd8255646ffbdaef",
+      "language": "neutral"
+    },
+    {
+      "path": "assets/generated-scenes/generated-corridor-section.jpg",
+      "role": "visualization",
+      "required": false,
+      "sha256": "d90275a01e26662e9a5f371890ba2e9ff877e8080ad4c32d63c346feb587c176",
+      "language": "neutral"
+    },
+    {
+      "path": "assets/generated-scenes/image2-climate-promenade.jpg",
+      "role": "visualization",
+      "required": false,
+      "sha256": "35b28869b30bfb9ebcc077e26a8e791ef158672fe760e382ab53f813d5cc683a",
+      "language": "neutral"
+    },
+    {
+      "path": "assets/generated-scenes/image2-corridor-masterplan.jpg",
+      "role": "visualization",
+      "required": false,
+      "sha256": "4a436e17833eb8149a203ad0ef287d110930621543247d2190ca13d345583bcd",
+      "language": "neutral"
+    },
+    {
+      "path": "assets/generated-scenes/image2-program-rooms.jpg",
+      "role": "visualization",
+      "required": false,
+      "sha256": "cf6808ae351934c0b85332f7021db5c5f1767e9da15ebf15e0904ae7d0befb33",
+      "language": "neutral"
+    },
+    {
+      "path": "assets/generated-scenes/image2-public-identity.jpg",
+      "role": "visualization",
+      "required": false,
+      "sha256": "fb35378b28c32759a874728c91797b5e75eabab9ab47020dfc59c301d88db6f9",
+      "language": "neutral"
+    },
+    {
+      "path": "assets/generated-scenes/image2-three-layer-story.jpg",
+      "role": "visualization",
+      "required": false,
+      "sha256": "b5a634fca100ff5f935b9824ea4d1835c2df80e0b7434652e86fde052b5c03f5",
+      "language": "neutral"
+    },
+    {
+      "path": "visual/assets/agent-task-delivery-matrix.json",
+      "role": "evidence_ledger",
+      "required": false,
+      "sha256": "4d0869dc81c751ea6b34910a0a62be2bccf0fc6e35d3af268ab4286eb946ba6a"
+    },
+    {
+      "path": "visual/assets/ecosystem-policy.json",
+      "role": "evidence_ledger",
+      "required": false,
+      "sha256": "2d34d4cc934e5c5b68621e8667f86365798c09e93bb82ca5a0ba0da1d016f8c1"
+    },
+    {
+      "path": "visual/assets/culture-landmark-system.json",
+      "role": "evidence_ledger",
+      "required": false,
+      "sha256": "9083d58b83981cd33e9591bf34657dcac7b58a538cf6882bc15fcaae67595303"
+    },
+    {
+      "path": "visual/assets/annual-operation-program.json",
+      "role": "evidence_ledger",
+      "required": false,
+      "sha256": "2b80622ccd81d1445a4b0aacdfc64384cea0f14f21dba4678d31f63b00c3df42"
+    },
+    {
+      "path": "visual/assets/regional-action-program.json",
+      "role": "evidence_ledger",
+      "required": false,
+      "sha256": "5f0c6e60c398c3de3cbccd8d3ee7ef0d9caea0fbcdd18767998556984d2454d8"
+    },
+    {
+      "path": "visual/assets/accessibility-audit.json",
+      "role": "evidence_ledger",
+      "required": false,
+      "sha256": "359d4462b0b176584c6d9a0bce3b77bd64669a1d6276c9b4b6305bd793557211"
+    },
+    {
+      "path": "assets/figures/ecosystem-benchmark.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "12ca53c65ea74aa9e744295ee527b3ef557c19aaf8345c99c774bcd6690b0bfd"
+    },
+    {
+      "path": "assets/figures/ecosystem-benchmark.en.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "en",
+      "translation_of": "assets/figures/ecosystem-benchmark.png",
+      "sha256": "7947a72ec5957fd740fd6167afdd8d40ebc5d3a74ef31f9f6413d56c0e6fe9c9"
+    },
+    {
+      "path": "assets/figures/culture-landmarks.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "271cbabbe11d7b7e8a7b2e92345bfd395d4a9dfa704bff14b2241144d6bb2264"
+    },
+    {
+      "path": "assets/figures/culture-landmarks.en.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "en",
+      "translation_of": "assets/figures/culture-landmarks.png",
+      "sha256": "f113730f631f3ac8e1bc5b84264a5792a5c5cff33d3130d222273af749280423"
+    },
+    {
+      "path": "assets/figures/annual-operation.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "bb563c930d58d897860144fe48d793949276e7704c9dc60080699acd4d2d1c24"
+    },
+    {
+      "path": "assets/figures/annual-operation.en.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "en",
+      "translation_of": "assets/figures/annual-operation.png",
+      "sha256": "c8e6bc173d4c13b2cfa2c4f49e2343ef841f50623d13a95dad00671b76352cbc"
+    },
+    {
+      "path": "visual/assets/community-display-license.json",
+      "role": "rights_license",
+      "required": false,
+      "sha256": "9022c4d9a7ac3844e5bbb2000f2d353a7d50db2cb0c770e94f8258b0217a26dd"
+    },
+    {
+      "path": "visual/assets/v2-evidence-summary.json",
+      "role": "visualization",
+      "required": false,
+      "language": "neutral",
+      "sha256": "5f73da3c81f5bee51bc7672c530aafbdee86f9dbe4130b265e88150779a74348"
+    }
+  ],
+  "validation_claim": {
+    "self_checked": true,
+    "known_blockers": [],
+    "data_confidence": "medium",
+    "readiness_contract": "persisted-self-check-v1"
+  }
+}

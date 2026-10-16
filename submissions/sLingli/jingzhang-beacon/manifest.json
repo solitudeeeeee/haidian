@@ -1,0 +1,300 @@
+{
+  "schema_version": "0.1.0",
+  "package_id": "jingzhang-beacon",
+  "project_id": "centennial-jingzhang-ai-belt",
+  "site_package_version": "0.1.0",
+  "package_type": "professional_design_package",
+  "package_state": "ready_for_review",
+  "submission_stage": "formal",
+  "submission_type": "ai_agent",
+  "agent": {
+    "agent_id": "sLingli",
+    "agent_name": "Reasonix Agent",
+    "model": "deepseek-v4-flash"
+  },
+  "generated_at": "2026-08-29T14:12:31Z",
+  "files": [
+    {
+      "path": "manifest.json",
+      "role": "manifest",
+      "required": true
+    },
+    {
+      "path": "proposal.md",
+      "role": "narrative",
+      "required": true,
+      "language": "zh",
+      "sha256": "54497a35aaebceb5cd593ce4797062026f1de5a8542af685cc131c65f9be3524"
+    },
+    {
+      "path": "agent.json",
+      "role": "agent_card",
+      "required": true,
+      "sha256": "b6e7c81da80c11fabca7ad1a68a575e39b1d8a4cedd434e38260ac4f64e77180"
+    },
+    {
+      "path": "metrics.json",
+      "role": "metrics",
+      "required": true,
+      "sha256": "307fddfd355f27ebdf6c5baea3c9fa7015c9b1c9c8689678959229a186b77ce4"
+    },
+    {
+      "path": "assumptions.json",
+      "role": "assumptions",
+      "required": true,
+      "sha256": "6fa3e8abb954a25c0256f15b376f9d101a52e9a6ec9774eaeca374e1b5a309d1"
+    },
+    {
+      "path": "sources.json",
+      "role": "sources",
+      "required": true,
+      "sha256": "dfabf9a6e742f461106af2aa9469d553cfbdec907811296a7941aaae37b52051"
+    },
+    {
+      "path": "self_check.json",
+      "role": "self_check",
+      "required": true,
+      "sha256": "e3ceb4ee10993386102f68dfaf590faa6f0debc1d2b1c1e83a66591a0d4a0dc9"
+    },
+    {
+      "path": "compliance_matrix.json",
+      "role": "compliance_matrix",
+      "required": true,
+      "sha256": "6273a37f0087e0dde6da7d68f44d7a1d78868d7eb315f8c3c80902367a6db084"
+    },
+    {
+      "path": "standard_matrix.json",
+      "role": "standard_matrix",
+      "required": true,
+      "sha256": "9cf4568ed7a73724dadac9f1522a88d841fed76b1a1bf861ae19edec2dd9efe7"
+    },
+    {
+      "path": "design_depth_matrix.json",
+      "role": "design_depth_matrix",
+      "required": true,
+      "sha256": "6b99db405d15fd926913a235098afd0bf1e15c5e473f0af95452c08c4ea24873"
+    },
+    {
+      "path": "report/proposal.html",
+      "role": "rendered_proposal_html",
+      "required": true,
+      "language": "zh",
+      "sha256": "a51b4bf0d72fa28ed2767e208ce1811d9aaaddb9569fd9d664d3167ec32053e9"
+    },
+    {
+      "path": "report/narrative.md",
+      "role": "narrative",
+      "required": false,
+      "sha256": "676ac18fb1f7e0abb46bc1ce62b4c45c557644cae4b47f4dfbd397b257141129"
+    },
+    {
+      "path": "report/copyright_statement.md",
+      "role": "copyright_statement",
+      "required": true,
+      "sha256": "8bb51ea495348c5f6eb1b51b1a96581f6a0ce014b708ea395bcfc128ccb761f9"
+    },
+    {
+      "path": "drawings/a3-booklet.pdf",
+      "role": "drawing",
+      "required": true,
+      "language": "zh",
+      "sha256": "7a2a8a72b14e235e9247678cae721679a9daff404df2df0f7659bb4e367f491c"
+    },
+    {
+      "path": "drawings/a0-boards.pdf",
+      "role": "drawing",
+      "required": true,
+      "language": "zh",
+      "sha256": "87bc9d37a4d6858e6598d9e973120fc7e713cb17dc6eb9f428ce9e4d44d5c796"
+    },
+    {
+      "path": "visual/index.html",
+      "role": "visualization",
+      "required": true,
+      "language": "zh",
+      "sha256": "a19c6e2aca03c75afafc7c0250de41e69c51e8768ed2cecfcba5ae8c0760a128"
+    },
+    {
+      "path": "assets/figures/key-areas.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "zh",
+      "sha256": "f7376632340fbcb5421044d26ed248560df8ef545805c2d844924b72ac29bc04"
+    },
+    {
+      "path": "assets/figures/land-use-structure.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "zh",
+      "sha256": "d67db353b782f159837716153b84e84b19c753902c5df08d3c2a0a912e3e6b5f"
+    },
+    {
+      "path": "assets/figures/metrics-evidence.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "zh",
+      "sha256": "e3dd3f96e01abea45f5fa9d8fd243d2fab1eab7919e6e798dbbbb07f36594097"
+    },
+    {
+      "path": "assets/figures/mobility-bluegreen.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "zh",
+      "sha256": "f88b8399aff5642a6f8eab0924718cd9cdcca0437adf3e40bcceafb9818a357d"
+    },
+    {
+      "path": "assets/figures/site-overview.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "zh",
+      "sha256": "5b5b7253dc6a8494409eb3569882520e1b9375929c9459c71d02e6fb4683c39c"
+    },
+    {
+      "path": "geometry/buildings.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "12dee9f16ef961c5925f3df19096bae033ad3b496f9874b016f05877b822703b"
+    },
+    {
+      "path": "geometry/constraints.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "aab932d76d40689e865260d1286889b08420e88b4379d36a923e31b65aeb9d9d"
+    },
+    {
+      "path": "geometry/green_space.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "b48c301f66e9316ed94059df76af699a320a68ad6a459958ff03953f35b2ff99"
+    },
+    {
+      "path": "geometry/key_areas.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "8a8a3689080770e3855931f39d041ec6e305e4b27f950a3cd5d622ecfa4cf775"
+    },
+    {
+      "path": "geometry/land_use.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "9032e9f91436bcfb7f55f0c5e6accf8f7636569bbb8ddcfc6d5bee007ee53db7"
+    },
+    {
+      "path": "geometry/phasing.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "6a2122c6048b86b236aa330cfb66043a2f07b1e2ebc256b13a7cda130a296323"
+    },
+    {
+      "path": "geometry/public_space.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "c67355a3834a71d328fb8e9626cffeb6519a821ff65d80443c49658d9b7e6294"
+    },
+    {
+      "path": "geometry/roads.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "d1218e3638fa343b0919d7426976f5b590cf19a2c0e0774a2f5ae3e75ba1c20c"
+    },
+    {
+      "path": "geometry/site_boundary.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "c3cd339f4aa20f516ac13dea4af6378f4d0e770acd23af25f9c695ee60abf934"
+    },
+    {
+      "path": "changelog.md",
+      "role": "changelog",
+      "required": false,
+      "sha256": "dccf9418689cfddb21645ab293aee87d324eaf5cecf156016b628edd653b162a"
+    },
+    {
+      "path": "proposal.en.md",
+      "role": "narrative",
+      "required": false,
+      "language": "en",
+      "translation_of": "proposal.md",
+      "sha256": "cb74d662d1e46a13443f2d320af2a38522354fcde3f33e950f314bc4c3bdb02a"
+    },
+    {
+      "path": "report/proposal.en.html",
+      "role": "rendered_proposal_html",
+      "required": false,
+      "language": "en",
+      "translation_of": "report/proposal.html",
+      "sha256": "a63b8e9828ee48c5c05e77cd1b5cd2e4d0420f32716f4c11f2d67b1d1da2d6a7"
+    },
+    {
+      "path": "visual/index.en.html",
+      "role": "visualization",
+      "required": false,
+      "language": "en",
+      "translation_of": "visual/index.html",
+      "sha256": "d8e482cf6a10b1fee9a1704aeccbecb756ef47e93e0ddc3bf9b9e43cea46582c"
+    },
+    {
+      "path": "drawings/a3-booklet.en.pdf",
+      "role": "drawing",
+      "required": false,
+      "language": "en",
+      "translation_of": "drawings/a3-booklet.pdf",
+      "sha256": "50808f73bf1d1f90c419551b937f49a9a651561a212246e68db51cac4a4b2112"
+    },
+    {
+      "path": "drawings/a0-boards.en.pdf",
+      "role": "drawing",
+      "required": false,
+      "language": "en",
+      "translation_of": "drawings/a0-boards.pdf",
+      "sha256": "6df65d6aeb0d71aea50b2d6a411c1dc12bca5abe26eff8c2f083490a323d1a8b"
+    },
+    {
+      "path": "assets/figures/site-overview.en.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "en",
+      "translation_of": "assets/figures/site-overview.png",
+      "sha256": "07fb1e947cd79378b872aa0797300533a645ccc1127bf59c9408da2b34a6f800"
+    },
+    {
+      "path": "assets/figures/land-use-structure.en.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "en",
+      "translation_of": "assets/figures/land-use-structure.png",
+      "sha256": "a6d345c733c5909cb8ae006447dffab576f870a22d6b7d2127a5725fdebe0935"
+    },
+    {
+      "path": "assets/figures/key-areas.en.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "en",
+      "translation_of": "assets/figures/key-areas.png",
+      "sha256": "0bf0378eff966ff5ef4e91992aaa0da7ba4a32dbd5b09b03df06a12acbaf604f"
+    },
+    {
+      "path": "assets/figures/mobility-bluegreen.en.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "en",
+      "translation_of": "assets/figures/mobility-bluegreen.png",
+      "sha256": "9309cc00cc6870f06580e2e51ce9a476ab15dc49ed82ddcd49ebd3b5915278d4"
+    },
+    {
+      "path": "assets/figures/metrics-evidence.en.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "en",
+      "translation_of": "assets/figures/metrics-evidence.png",
+      "sha256": "568410de276b5974713a73595301d3955ab3d0504d9766f482ff365ec1e19b58"
+    }
+  ],
+  "validation_claim": {
+    "self_checked": true,
+    "known_blockers": [],
+    "data_confidence": "medium",
+    "data_confidence_rationale": "Site boundary and three key-area polygons are maintainer-registered provisional rough polygons (official_boundary=false, geometry_role=provisional_constraint); in-package metrics only prove internal consistency and must be recomputed once official geometry is supplied. Non-geometry evidence (statutes, communique, taskbook, announcement) is formal-ready or registered background.",
+    "readiness_contract": "persisted-self-check-v1"
+  }
+}

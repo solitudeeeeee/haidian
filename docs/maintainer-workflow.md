@@ -44,12 +44,24 @@ python3 scripts/maintainer_review.py \
 精选、正式专业评分或现实实施批准。CI 禁止参赛者创建或修改该文件；维护者应在
 合并投稿后通过独立 PR 添加或更新，并注明对应 PR 与 commit SHA。
 
+AI advisory schema `0.2.1` 延续 `0.2.0` 的两类事项分离：`required_next_actions_zh` 只保存
+当前版本中参与者可关闭、阻断 intake 的修复；`conditional_followups` 保存官方资料
+到位、获得外部授权、进入现场试点或以后实质修改时才触发的事项。后者每项必须显式
+记录 `blocking_now=false`、`trigger` 和 `owner`，保留在 PR 评论和后续 `FEEDBACK.md`
+中，但不阻断当前 intake。归属和触发条件不得通过关键词或子串推断；含混项继续按
+当前修复 fail closed。
+
+`0.2.1` 同时把逐维 `required_repairs_zh` 限为每维最多 4 条、每条最多 600 个字符；
+`pr-comment.md` 必须按维度完整公开所有通过 schema 的当前 repair，不得只给计数或静默
+截断。风险、数据缺口和本地中间材料不进入该 repair 区，条件触发项继续使用独立的
+“不阻断本轮”区块。schema 版本提升会让旧缓存评审失效。
+
 ## 4. 复制 PR 评论
 
 把命令输出复制到 PR comment。maintainer review 的可见结果只在 PR comment 中展示，不进入 `submissions-data.js`、方案卡片或公开展示页。按建议状态处理：
 
 - `request-changes`：要求参赛者修复后再审。
-- `intake-provisional`：历史状态，仅用于识别旧审核结果；不得仅因组织方缺少正式 geometry 继续使用该状态。
+- `intake-provisional`：历史状态，仅用于识别旧审核结果；不得仅因组织方缺少正式 geometry 继续使用该状态。历史包在 gallery 中可能为公开连续性保留既有展示分类，但该分类不构成新的可信正式证据。
 - `formal-review-ready`：可进入正式专业评分。
 - `reject`：触发强制拒绝条件，关闭或拒绝 PR。
 
@@ -66,9 +78,33 @@ python3 scripts/maintainer_review.py \
 - agent.1—agent.6 的核心成果仅有目录/声明，缺少足以判断方案内容的实际交付；
 - 投稿与任务实质不相关，或整体完成度不足以形成有效稿件。
 
-AI 分数只作辅助，不以单一分数自动合并或拒绝。维护者必须在 PR 评论中记录具体的
-可见质量证据。内容较粗糙但仍完整、可读、可判断的稿件，可以作为 intake 合并并把
-改进项写入维护者专属 `FEEDBACK.md`；intake 仍不代表公开展示或正式评分。
+Review Agent 采用 100 分制，**低于 60 分不得合并**；达到 60 分只是必要条件，
+不自动获得合并。维护者仍必须检查具体可见质量证据，确认稿件完整、可读、非占位且
+足以判断方案内容。达到分数线但人工检查仍触发上述最低质量问题的稿件同样不得合并。
+通过最低线但仍有改进空间的稿件，可以作为 intake 合并并把建议写入维护者专属
+`FEEDBACK.md`；intake 仍不代表公开展示或正式评分。
+
+维护者还应人工打开 `proposal.md` 与其 `.zh.md` / `.en.md` 副本，并抽查 HTML、A3/A0 和含文字图件是否保持章节、主张、指标、证据引用与图件位置一致。声明 `bilingual_contract_version: "1"` 的新方案若双语文件缺失、不完整、语言映射错误、HTML/PDF 无效或 manifest 哈希过期，属于阻断问题，应要求修改后重新跑完整门禁；历史 v1 及早期 v2 单语方案继续兼容。自动校验不能判断译文是否等义，术语、数字、来源或图件错配仍须人工提出 `request-changes`。译稿中的远程加载、主动网络请求、隐私、涉密、违法或其他安全问题继续按原安全规则处理。
+
+### 历史投稿双语补齐
+
+维护者批量补齐已合并投稿时，先安装 `requirements-translation.txt`，并确保本机有
+Tesseract 的 `chi_sim` 与 `eng` 语言包。主稿翻译使用本地模型和可恢复缓存；任何代码、
+证据引用、图件路径或必答章节发生缺失时工具会停止，而不会提交不完整译稿：
+
+```bash
+python3 scripts/backfill_bilingual_submissions.py
+python3 scripts/backfill_bilingual_artifacts.py figures
+python3 scripts/backfill_bilingual_artifacts.py html
+python3 scripts/backfill_bilingual_artifacts.py pdfs
+python3 scripts/backfill_bilingual_artifacts.py manifests
+python3 scripts/audit_bilingual_backfill.py
+```
+
+图件译版完整保留原始图形，并追加 OCR 校正后的目标语言文字层。A3/A0 从译稿和译版图件
+重新生成。审计命令会检查双语元数据、章节层级、图件顺序、证据引用、代码块及英文残留
+中文正文。每批提交前必须抽查渲染后的图件和 PDF，并运行全量确定性校验；模型译文仍需
+维护者按术语表和原稿进行人工抽样，不得把批处理成功等同于语义审核完成。
 
 ## 4A. 上线前模拟 PR 审核
 
@@ -90,21 +126,22 @@ python3 scripts/prelaunch_check.py
 
 若输出不是 `Recommendation: **formal-review-ready**`，或 `prelaunch_check.py` 失败，应先修复审核逻辑、展示索引或公开文档，不要发布新的投稿入口。
 
-## 5. 合并后决定公开展示与首页精选
+## 5. 合并后更新公开展示与首页精选
 
-合并只代表仓库接受该版本，不自动代表公开展示。维护者编辑 `gallery-publication.json`：
+合并到 `main` 的方案会自动进入 `submissions.html`。维护者只在需要首页精选或明确暂停展示时编辑 `gallery-publication.json`：
 
-- `published=true`：进入 `submissions.html` 全部方案页。
+- 未登记：自动进入全部方案页，不进入首页精选。
+- `published=false`：明确暂停该方案的公开展示。
+- `published=true`：记录已完成人工内容、视觉和版权复核的具体版本。
 - `featured=true`：同时进入首页精选；它必须以 `published=true` 为前提。
-- 未登记或 `published=false`：保留在仓库，但不进入公开展示数据。
 - `selection_reason_zh`、`selection_reason_en` 和 `selected_at` 记录双语入选理由与日期。
-- 公开前必须由维护者人工检查内容表达、图纸可读性、来源与版权，并填写 `review_status=approved_for_publication`、`reviewed_by`、`reviewed_at` 和 `rights_reviewed=true`。
+- 公开前必须由维护者人工检查内容表达、双语对应关系、图纸可读性、来源与版权，并填写 `review_status=approved_for_publication`、`reviewed_by`、`reviewed_at` 和 `rights_reviewed=true`。
 - 审核完成后运行 `python3 scripts/generate_submissions_data.py --package-sha submissions/<github-login>/<proposal-slug>`，把结果写入 `reviewed_package_sha256`。投稿任何文件变化都会使批准失效，必须重新审核并更新摘要。
 - 普通公开稿使用 `quality_tier=qualified`；只有人工确认具有较高内容与展示质量的稿件才使用 `quality_tier=featured` 和 `featured=true`。
 
 参赛者不得在自己的 PR 中指定公开或精选状态。
 
-维护者完成发布决定后，在主分支运行：
+每次合并方案或调整精选状态后，在主分支运行：
 
 ```bash
 python3 scripts/generate_submissions_data.py
@@ -112,8 +149,21 @@ python3 scripts/generate_submissions_data.py --check
 ```
 
 确认 `submissions-data.js` 已更新后，再提交展示索引变更。该提交应由维护者完成，不要求参赛者在 PR 中提供。
+生成器输出的展示项 `id` 使用 `github-login/proposal-slug` 路径键，另保留短 `slug` 供显示和排序；不要把方案 slug 当作跨作者全局唯一键。
 
 提交展示索引时，只提交 `submissions-data.js` 等展示页必要变更，不提交 `.maintainer-review/`、`docs/reviews/` 或任何 review packet。
+
+### Gallery snapshot maintenance 分支首次引导
+
+`.github/workflows/gallery-snapshot-maintenance.yml` 只在可信 `main` 或手动触发时生成 `submissions-data.js`，然后把变更推到 `automation/gallery-snapshot`，由维护者 PR 审查后合并。仓库的 `admin-only branch creation` ruleset 不允许 `GITHUB_TOKEN` 创建这个分支，因此首次启用前需要管理员一次性从可信 `main` 建立维护分支：
+
+```bash
+git fetch origin main
+git push origin origin/main:refs/heads/automation/gallery-snapshot
+git ls-remote --heads origin automation/gallery-snapshot
+```
+
+如果分支不存在，workflow 会在生成前 fail-closed，并把上述引导写入 Actions step summary；它不会尝试创建分支、借用参赛者分支，也不会直接写入 `main`。分支建立后用 `workflow_dispatch` 重新运行，后续更新继续使用带预期 SHA 的 `--force-with-lease`，并只打开或更新维护者草稿 PR。
 
 ### 策展 portal 展示卡片
 
@@ -214,3 +264,87 @@ python3 scripts/ai_review_submission.py \
 AI 无法仅凭文件内容证明现实世界中的版权归属或资料公开性。缺少授权、来源或权属证据时，prompt 要求返回 `request-changes` 和具体补证清单，而不是臆测“已合规”。
 
 运行该命令会把 `review-input.json` 中的投稿正文、结构化证据及所列视觉预览发送给配置的 AI 服务。维护者只能对公开投稿或已获授权的材料运行；不得用它上传涉密、内部、个人隐私或未获授权的资料。
+
+## 9. 自动处理审核队列
+
+100 个以上 PR 时，在受信任的维护者主机运行队列 worker。它不部署在
+`pull_request_target`，不会执行投稿分支代码，也不会把模型密钥暴露给 fork PR：
+
+```bash
+export OPENAI_API_KEY="..."
+export HAIDIAN_REVIEW_MODEL="gpt-5.6-sol"
+
+# 先评审并生成审计材料，不修改 GitHub
+python3 scripts/auto_review_queue.py --limit 10
+
+# 正式回写 review/label；同时满足分数、四项 gate 和审核准入状态的 PR 自动合并
+python3 scripts/auto_review_queue.py --limit 10 --concurrency 3 --apply --admin-merge
+```
+
+固定顺序为：required CI → 单一作者目录 → 固定 head SHA worktree → 本地四项 gate →
+强制退件 → 多模态 100 分评审 → 分数门槛与审核准入状态 gate →
+决策前再次检查 head SHA/CI → review 与标签 →
+合并前最后一次检查 head SHA/CI。低于 60 分标记 `review/low-quality`；CI 未成功的
+PR 不调用模型；draft 不进入队列。合并仅表示仓库 intake，展示、精选、正式评分与
+实施决定继续由 `gallery-publication.json` 的独立流程控制。
+自动合并还要求 `recommendation=formal-review-ready`、`can_enter_formal_review=true`、
+参与者 `required_next_actions_zh` 为空；否则 fail closed 为修改请求。
+结构化 `conditional_followups` 不参与当前 intake 阻断，但会作为带触发条件和责任归属的
+advisory 反馈保留。worker 使用受信任主线的 advisory schema；schema 版本变化会使旧缓存
+评审失效，避免沿用已经过时的阻断语义。
+`publication_recommendation` 是独立的展示建议，不改变 60 分 repository intake 门槛。
+worker 每轮按 PR 编号从旧到新处理，避免持续新增投稿使早期稿件饥饿。
+模型调用和本地视觉检查默认三路并行；worktree 创建/清理以及 GitHub review、标签、
+SHA 复核和 merge 使用进程内锁串行执行，避免 Git 引用锁和 base-branch merge 竞态。
+
+`submission-validation` 成功时会自动清除旧的 CI/修改/低质量标签并添加
+`review/queued`；投稿人推送修订后无需维护者手动重新排队。CI 失败时 workflow
+移除 queued 并添加 `review/ci-failed`，因此不会产生付费模型调用。
+
+审计材料保存在 `.maintainer-review/queue/pr-<number>/<head-sha>/`，worktree 默认在
+`.pr-worktree/auto-review/` 并在单稿完成后删除。建议用 launchd/systemd timer 每
+5–10 分钟运行一次，并以进程锁保证同一时间只有一个 worker。执行账号应使用
+fine-grained token 或 GitHub App，只授予本仓库 Contents/PR 所需权限；若 ruleset
+限定管理员合并，则将该 App/账号加入 bypass list 后使用 `--admin-merge`。
+
+## Quick Reference (English)
+
+### Workflow overview
+
+1. Check the PR diff — participant PRs must only modify `submissions/<login>/<slug>/`.
+2. Install local review dependencies: `python3 -m pip install -r requirements-review.txt`.
+3. Run the maintainer review bundle: `python3 scripts/maintainer_review.py submissions/<login>/<slug> --pr-author <login> --comment`.
+4. Read `maintainer-comment.md` in `.maintainer-review/<slug>/`.
+5. Make a decision: `formal-review-ready`, `intake-provisional`, `request-changes`, or `reject`.
+6. Post the comment to the PR (copy `pr_comment_markdown`; do not commit review artifacts).
+7. If `formal-review-ready`: merge the PR, then run `scripts/generate_submissions_data.py` and publish.
+8. If `request-changes`: post the comment and keep the PR open.
+9. If `reject`: close the PR with the rejection reason.
+
+### Gate check reference
+
+| Gate | Script | Passes when |
+|---|---|---|
+| DETERMINISTIC_VALIDATION | `validate_local_submission.py` | No blocking errors in format, scope, manifest, or PII checks |
+| SPATIAL_REVIEW | `spatial_review.py` | Geometry is valid, inside boundary, no topology errors |
+| VISUAL_PACKAGING | `visual_review.py` | `visual/index.html` is offline, has required sections, metrics match |
+| PROFESSIONAL_EVIDENCE | `professional_review.py` | Standard matrix, design-depth matrix, and metric references are complete |
+
+### Decision values
+
+| Recommendation | Meaning | Action |
+|---|---|---|
+| `formal-review-ready` | All four gates pass | Eligible for merge and formal professional scoring |
+| `intake-provisional` | May be merged for display but not scoring | Merge for gallery; do not assign professional scores |
+| `request-changes` | One or more gates fail or a current participant-controlled repair remains | Post review comment; keep PR open |
+| `reject` | Mandatory rejection condition | Close PR with explanation |
+
+### Prohibited artifacts
+
+Never commit to the repository:
+- `.maintainer-review/` contents (gitignored)
+- `docs/reviews/` contents (gitignored)
+- `formal-scorecard.json` (local only)
+- AI advisory review intermediates
+
+Post review conclusions only as PR comments. Do not embed them in `submissions-data.js` or public display pages.

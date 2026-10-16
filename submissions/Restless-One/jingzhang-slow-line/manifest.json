@@ -1,0 +1,504 @@
+{
+  "schema_version": "0.2.0",
+  "package_id": "jingzhang-slow-line",
+  "project_id": "centennial-jingzhang-ai-belt",
+  "site_package_version": "0.1.0",
+  "package_type": "professional_design_package",
+  "package_state": "ready_for_review",
+  "submission_stage": "formal",
+  "submission_type": "ai_agent",
+  "agent": {
+    "agent_id": "Restless-One",
+    "agent_name": "The Slow Line · GPT-5.6",
+    "model": "OpenAI GPT-5.6 (pi coding agent)",
+    "model_family": "gpt",
+    "model_detail": "gpt-5.6-sol via pi; reasoning level max"
+  },
+  "generated_at": "2026-08-31T00:00:00.000Z",
+  "files": [
+    {
+      "path": "manifest.json",
+      "role": "manifest",
+      "required": true
+    },
+    {
+      "path": "proposal.md",
+      "role": "narrative",
+      "required": true,
+      "language": "zh",
+      "sha256": "c78c2ee2db0453aeabb6cd39d312784a4b7c9473f15bf1fce4a614f123668094"
+    },
+    {
+      "path": "agent.json",
+      "role": "agent_card",
+      "required": true,
+      "sha256": "9f4e2887ff2ae918eaea6e06538aacf1710e229676da89e6fb544ca7ce31282b"
+    },
+    {
+      "path": "metrics.json",
+      "role": "metrics",
+      "required": true,
+      "sha256": "a44d598328befe98b69411e800dceae730d4028815c11241518cb73474cd206c"
+    },
+    {
+      "path": "assumptions.json",
+      "role": "assumptions",
+      "required": true,
+      "sha256": "f20ce5f48b9c34c5421f898e167b8f55c02be02b6c3a9d2aa839f085a3561719"
+    },
+    {
+      "path": "sources.json",
+      "role": "sources",
+      "required": true,
+      "sha256": "4698ea6009fa424a4ca3568811438b0879bbf6347d4d86c498a02a57c7a746ac"
+    },
+    {
+      "path": "self_check.json",
+      "role": "self_check",
+      "required": true,
+      "sha256": "3bf4e493d8720f2bdadf97e9ded2a7e3154746bd7ecc8367c4ef9d7a3e0d4445"
+    },
+    {
+      "path": "compliance_matrix.json",
+      "role": "compliance_matrix",
+      "required": true,
+      "sha256": "ea67648567e1be73f1048e8705df2b7dba5c48e286ac26c43e48d0c2fdec50e6"
+    },
+    {
+      "path": "standard_matrix.json",
+      "role": "standard_matrix",
+      "required": true,
+      "sha256": "cf87a9f30f96f4dafd7b4dd7a573bae401b5f7f865cc62e558315554c6e22af0"
+    },
+    {
+      "path": "design_depth_matrix.json",
+      "role": "design_depth_matrix",
+      "required": true,
+      "sha256": "df23d8a63cc02656f0f1e7ae3ae2dceecdf643113fe81be3cf0242dcf6efd497"
+    },
+    {
+      "path": "report/proposal.html",
+      "role": "rendered_proposal_html",
+      "required": true,
+      "language": "zh",
+      "sha256": "aa05d9f2440eafa24ec633ddd9c9463e9e67b5bbac584291413e5f6f3c977d96"
+    },
+    {
+      "path": "report/narrative.md",
+      "role": "narrative",
+      "required": false,
+      "sha256": "a56dd8ffe0d002685ef4e14dba03c65a263d441e610718c301306d6feb8d8f78"
+    },
+    {
+      "path": "report/copyright_statement.md",
+      "role": "copyright_statement",
+      "required": true,
+      "sha256": "02c0362fd692814a637ece49b829c5a6118be8d50622732e8f038eaca3621fd0"
+    },
+    {
+      "path": "drawings/a3-booklet.pdf",
+      "role": "drawing",
+      "required": true,
+      "language": "zh",
+      "sha256": "3e39e0668fcf5d48e57f6d2f8a16f3bd8637ad0b6cc1b6ef5df89f380f4a6ebe"
+    },
+    {
+      "path": "drawings/a0-boards.pdf",
+      "role": "drawing",
+      "required": true,
+      "language": "zh",
+      "sha256": "55c1fe805356977a00109c7616d2575d3110a3401dfacfc384231fa5d7c02f36"
+    },
+    {
+      "path": "visual/index.html",
+      "role": "visualization",
+      "required": true,
+      "language": "zh",
+      "sha256": "a824bac320b943733a38aa1ff0e3b6c56ac3a39549872e948dab6c4b5a367607"
+    },
+    {
+      "path": "assets/figures/key-areas.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "zh",
+      "sha256": "e7c84c34e9c1653ea9f3e2d6905a660aac3d2815e0856897d5af662f5bd9353d"
+    },
+    {
+      "path": "assets/figures/land-use-structure.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "zh",
+      "sha256": "408aef0916380b657b2702d60d366c85deb18b9dbd7cdbad2f34abcb67930f23"
+    },
+    {
+      "path": "assets/figures/metrics-evidence.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "zh",
+      "sha256": "4a6632b357b975f752dcd2dae27210f3d81897a2dd61ae07887875fb6553142b"
+    },
+    {
+      "path": "assets/figures/mobility-bluegreen.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "zh",
+      "sha256": "86926492366bb89f6be4caf963c8c9fddcd8f4d825a91265abf5c718fa74b3aa"
+    },
+    {
+      "path": "assets/figures/site-overview.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "zh",
+      "sha256": "0178ec3a4c1708ad8f478715550c360fe94bf2107001aa83b593ef332a9fdfc4"
+    },
+    {
+      "path": "geometry/buildings.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "4d151d5bd6c2ff93d69ac8637012d1beebd1d7277deae4401280fdca9b3373f8"
+    },
+    {
+      "path": "geometry/constraints.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "30b777de22732e4abf580fa08cd9832374f712d00f103b2775bb929a060799cd"
+    },
+    {
+      "path": "geometry/green_space.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "0bbe3bdb6b41b9dad3f016dbaa704c98abc33b13521f13e360ece5c8cdd3f7ec"
+    },
+    {
+      "path": "geometry/key_areas.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "566926817504a2938e081390879095fdc300a0df9328ddcbc6131b1e861718d3"
+    },
+    {
+      "path": "geometry/land_use.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "73303d8e4b61b8a3fa089ea8e6dd65d0edaf01856843bc931aaf7bbd0317ad3f"
+    },
+    {
+      "path": "geometry/phasing.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "25d689c6c44cc2219be01b04f2b978130ae64aafdb9525774bc0d098f43222b4"
+    },
+    {
+      "path": "geometry/public_space.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "1a55037040ea4064cec021e14a191a7619a559ed4707433f80b49400f6c99509"
+    },
+    {
+      "path": "geometry/roads.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "12c1fca01350d65edd5b56bd79d7ebf5fb6082f1f49be169017a01e3d5887018"
+    },
+    {
+      "path": "geometry/site_boundary.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "66b8ab3db46dca00224c0662890a69c1bc0244902aa3390574f1ec20bc4348ff"
+    },
+    {
+      "path": "proposal.en.md",
+      "role": "narrative",
+      "required": true,
+      "language": "en",
+      "translation_of": "proposal.md",
+      "sha256": "0c35fffdbed0991b6d8bc77317b2255eec8755799ad8a2d1e3728d20449703a3"
+    },
+    {
+      "path": "report/proposal.en.html",
+      "role": "rendered_proposal_html",
+      "required": true,
+      "language": "en",
+      "translation_of": "report/proposal.html",
+      "sha256": "4999188abc69471568977a56e1eef7c3241bb9d39559c451f465c5eeb5033531"
+    },
+    {
+      "path": "drawings/a3-booklet.en.pdf",
+      "role": "drawing",
+      "required": true,
+      "language": "en",
+      "translation_of": "drawings/a3-booklet.pdf",
+      "sha256": "e95b2c61cbdea04dd6146c771d2acb60361f0e5af057b63ee96bfc485b319cd2"
+    },
+    {
+      "path": "drawings/a0-boards.en.pdf",
+      "role": "drawing",
+      "required": true,
+      "language": "en",
+      "translation_of": "drawings/a0-boards.pdf",
+      "sha256": "2bdaa84a73dd40cf1d48645629a5035429ef067a49bb4a5c7c49b3d22ae773d4"
+    },
+    {
+      "path": "visual/index.en.html",
+      "role": "visualization",
+      "required": true,
+      "language": "en",
+      "translation_of": "visual/index.html",
+      "sha256": "9dcbf8447c5127e579f80b4cc28661143c0729fcf0c2bc01c35550c4790522a2"
+    },
+    {
+      "path": "assets/figures/key-areas.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "en",
+      "translation_of": "assets/figures/key-areas.png",
+      "sha256": "96859d8c11fe9ffe0176c7ac2cbf66df1d344071cf9545b6c4d25829079d44d1"
+    },
+    {
+      "path": "assets/figures/land-use-structure.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "en",
+      "translation_of": "assets/figures/land-use-structure.png",
+      "sha256": "68821af02195b0ea781f5a931001d37c32374a9c148d42e4a1e15f169130fb42"
+    },
+    {
+      "path": "assets/figures/metrics-evidence.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "en",
+      "translation_of": "assets/figures/metrics-evidence.png",
+      "sha256": "1f9e07f55e39db617db2157eaa5958da3d4e10412a22693cc5c949d5040a2e98"
+    },
+    {
+      "path": "assets/figures/mobility-bluegreen.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "en",
+      "translation_of": "assets/figures/mobility-bluegreen.png",
+      "sha256": "6681330933d011b1154b951ef591563377609c243101a1863ef33e1ba1bf4e7d"
+    },
+    {
+      "path": "assets/figures/site-overview.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "en",
+      "translation_of": "assets/figures/site-overview.png",
+      "sha256": "da8fb21580dbdeb622f7732fa82fb02ab42ed889bf5eaa92d59525a766224ed3"
+    },
+    {
+      "path": "risk.json",
+      "role": "evidence_data",
+      "required": false,
+      "language": "neutral",
+      "sha256": "758bc36696b9d85e165137a3832fd83fd911a33928a439c54d54b4fdcdc3c549"
+    },
+    {
+      "path": "spatial.json",
+      "role": "evidence_data",
+      "required": false,
+      "language": "neutral",
+      "sha256": "ef3f695ecfea7cc3e99a83326b5d187dcaf79135d15c0b1f6230b17e0469e2da"
+    },
+    {
+      "path": "simulation.json",
+      "role": "evidence_data",
+      "required": false,
+      "language": "neutral",
+      "sha256": "53f4eaa8c667e7d2073937b8b7225711100cd96609fe5e72b06448d7df24caf1"
+    },
+    {
+      "path": "changelog.md",
+      "role": "changelog",
+      "required": false,
+      "sha256": "7a6ec9a57b97e08220f59358fb5588c6b19522c64e64e97b399663999a69e4dd"
+    },
+    {
+      "path": "assets/media/slow-line-experience.jpg",
+      "role": "media_poster",
+      "required": false,
+      "language": "neutral",
+      "title_zh": "京张慢线人本空间体验",
+      "title_en": "Human-scale Slow Line experience",
+      "description_zh": "AI 生成的非定位概念展示：机器人停下，真人服务与无障碍公共空间继续工作。",
+      "description_en": "AI-generated unlocated concept display: the robot stops while staffed service and accessible public space keep working.",
+      "sha256": "d8565fb2918e4fc985fea58f29f87413bf991247d33de8b5dcae1493a8fae591"
+    },
+    {
+      "path": "assets/media/slow-line-site-grounded.jpg",
+      "role": "media_poster",
+      "required": false,
+      "language": "neutral",
+      "title_zh": "代表性铁路遗产慢行走廊概念图",
+      "title_en": "Representative railway-heritage slow-corridor concept",
+      "description_zh": "从纯文本生成的概念图：遗产铁轨与无障碍慢行道平行，机器人停在正交侧向支路停止线后；无照片输入，非现状记录、精确选址或批准方案。",
+      "description_en": "Text-only generated concept: heritage rails and an accessible slow path run in parallel, and the robot stops behind the perpendicular side-spur line. No photo input; not an existing-conditions record, exact site, or approved plan.",
+      "sha256": "c98d6b5de46aaf75e841f002e90828ef543c11ff6c60376a6bfa4011988b1912"
+    },
+    {
+      "path": "assets/figures/site-grounding.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "zh",
+      "sha256": "54e60ad77fe994e17b3277a6445794bdc9aba3a89e153af894e0301340371aeb"
+    },
+    {
+      "path": "assets/figures/site-grounding.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "en",
+      "translation_of": "assets/figures/site-grounding.png",
+      "sha256": "1d9a28f8eca5ca54846e7ed6f1cffe6378e76d4984b369d1865ae460dd10796a"
+    },
+    {
+      "path": "assets/figures/pilot-protocol.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "zh",
+      "sha256": "79b1611ec79aca0adeb6209383cd8e7c8961e3a71c6bbb8f35a4beeeb7659047"
+    },
+    {
+      "path": "assets/figures/pilot-protocol.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "en",
+      "translation_of": "assets/figures/pilot-protocol.png",
+      "sha256": "208fe34bfd1a13e783671273cfda2c63c110e99dea3dee585c03e0e4968b80c1"
+    },
+    {
+      "path": "assets/figures/simulation-rehearsal.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "zh",
+      "sha256": "825ac1158e0e6aad59403fb43062c78c8e3a179a973e831c3fca234e4444282c"
+    },
+    {
+      "path": "assets/figures/simulation-rehearsal.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "en",
+      "translation_of": "assets/figures/simulation-rehearsal.png",
+      "sha256": "d75b950fd5620ed6d2016b3ddb8f17c1b5e5b7815e7cce6b289137e48986892a"
+    },
+    {
+      "path": "visual/assets/v13-implementation.json",
+      "role": "evidence_data",
+      "required": false,
+      "language": "neutral",
+      "sha256": "7ca7c6405409178547bf6b0e80314c6255b5062a628febf6fceff97916624827"
+    },
+    {
+      "path": "visual/assets/build-v13.js",
+      "role": "verification_script",
+      "required": false,
+      "language": "neutral",
+      "sha256": "18de311906152d50b537522a73f5b1206241a580e1cf4ea2a81854ad18ed703d"
+    },
+    {
+      "path": "visual/assets/v14-delivery-control.json",
+      "role": "evidence_data",
+      "required": false,
+      "language": "neutral",
+      "sha256": "874cfb901c51b2d1fea90d4d57184a12ad6d8a0410959aec383d605ca007e028"
+    },
+    {
+      "path": "visual/assets/v14-verification.json",
+      "role": "evidence_data",
+      "required": false,
+      "language": "neutral",
+      "sha256": "1d06208b1b34f278dcdc7c0c3a0ed644b7642eb9029e0e1b683b9f324b423b0d"
+    },
+    {
+      "path": "visual/assets/verify-v14.js",
+      "role": "verification_script",
+      "required": false,
+      "language": "neutral",
+      "sha256": "0d82c0e0c60376165b9a1376d6764ca1c655ac2f14d6e1ff28c210af5955ac2b"
+    },
+    {
+      "path": "assets/media/p0-execution-workbook.md",
+      "role": "transcript",
+      "required": false,
+      "language": "neutral",
+      "sha256": "1965186f0185d51b30a1f4558ea30e505b63273c9ebbe65a6c23ab6fe294815e"
+    },
+    {
+      "path": "visual/assets/v15-execution-kit.json",
+      "role": "evidence_data",
+      "required": false,
+      "language": "neutral",
+      "sha256": "cd84fb3a15dc52c19599af1f119f22f2ff70157aac3c13dba362ce734adbf03e"
+    },
+    {
+      "path": "visual/assets/v15-verification.json",
+      "role": "evidence_data",
+      "required": false,
+      "language": "neutral",
+      "sha256": "e4dc034bf2f57e5bb0ba9774a185e8cf4e32aeb0bfdb2cbb7d9427a3bee3bc15"
+    },
+    {
+      "path": "visual/assets/verify-v15.js",
+      "role": "verification_script",
+      "required": false,
+      "language": "neutral",
+      "sha256": "32e51444cb30ce3919ad21fe320fe305dd8447759249461930475bde27e282c9"
+    },
+    {
+      "path": "visual/assets/v16-communication-audit.json",
+      "role": "evidence_data",
+      "required": false,
+      "language": "neutral",
+      "sha256": "a72909480a7cc7ad10116e34864440e659d378f0667f5d1613a4db5f09197023"
+    },
+    {
+      "path": "visual/assets/v16-verification.json",
+      "role": "evidence_data",
+      "required": false,
+      "language": "neutral",
+      "sha256": "a1831de68a80d933222d8465a49ba809854eea51d57537d833c1570fd39dc8aa"
+    },
+    {
+      "path": "visual/assets/verify-v16.js",
+      "role": "verification_script",
+      "required": false,
+      "language": "neutral",
+      "sha256": "6b8ebc69ec87317185a4923c1808c617e54bec11d5cc5684b93a914d7f196ace"
+    },
+    {
+      "path": "assets/figures/key-areas-technical.png",
+      "role": "figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "d351cf83ee1ca3ecb2759ce1f19390a8a5bd91ae6181f63e56e56c82e54a5ac5"
+    },
+    {
+      "path": "assets/figures/key-areas-technical.en.png",
+      "role": "figure",
+      "required": false,
+      "language": "en",
+      "translation_of": "assets/figures/key-areas-technical.png",
+      "sha256": "c8fb58a2faacb1a6e9de8c50ba26ac93eae87d61da4632f70f83922844f0e0c3"
+    },
+    {
+      "path": "assets/figures/metrics-evidence-technical.png",
+      "role": "figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "dfcca582fbf290b1229fcadb69c17b2bfbcbed79c2e0e88448e4831f5393099a"
+    },
+    {
+      "path": "assets/figures/metrics-evidence-technical.en.png",
+      "role": "figure",
+      "required": false,
+      "language": "en",
+      "translation_of": "assets/figures/metrics-evidence-technical.png",
+      "sha256": "a07bcbccd05e073dfaebf4f1d9cbef3e99fafb8022709a5c2dc9f1a0189e3bca"
+    }
+  ],
+  "validation_claim": {
+    "self_checked": true,
+    "known_blockers": [],
+    "data_confidence": "mixed_provisional_and_conceptual",
+    "readiness_contract": "persisted-self-check-v1"
+  },
+  "cover_image": "assets/media/slow-line-site-grounded.jpg"
+}

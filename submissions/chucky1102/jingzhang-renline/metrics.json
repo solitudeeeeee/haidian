@@ -1,0 +1,377 @@
+{
+  "schema_version": "0.1.0",
+  "units": {
+    "length": "m",
+    "area": "sqm"
+  },
+  "metrics": {
+    "site_area_sqm": {
+      "status": "known",
+      "value": 11412825.386,
+      "unit": "sqm",
+      "source_files": [
+        "geometry/site_boundary.geojson"
+      ],
+      "formula": "EPSG:4548 polygon_area(site_boundary)",
+      "confidence": "medium",
+      "assumptions": [
+        "provisional boundary 精度限制:官方红线公布后需重算"
+      ]
+    },
+    "green_space_area_sqm": {
+      "status": "known",
+      "value": 1536519.643,
+      "unit": "sqm",
+      "source_files": [
+        "geometry/green_space.geojson"
+      ],
+      "formula": "EPSG:4548 area(union(green_space))",
+      "confidence": "medium",
+      "assumptions": [
+        "provisional boundary 精度限制:官方红线公布后需重算"
+      ]
+    },
+    "green_ratio": {
+      "status": "known",
+      "value": 0.134631,
+      "unit": "ratio",
+      "source_files": [
+        "geometry/green_space.geojson",
+        "geometry/site_boundary.geojson"
+      ],
+      "formula": "green_space_area_sqm / site_area_sqm",
+      "confidence": "medium",
+      "assumptions": [
+        "provisional boundary 精度限制:官方红线公布后需重算"
+      ]
+    },
+    "public_space_area_sqm": {
+      "status": "known",
+      "value": 600356.934,
+      "unit": "sqm",
+      "source_files": [
+        "geometry/public_space.geojson"
+      ],
+      "formula": "EPSG:4548 area(union(public_space))",
+      "confidence": "medium",
+      "assumptions": [
+        "provisional boundary 精度限制:官方红线公布后需重算"
+      ]
+    },
+    "public_space_ratio": {
+      "status": "known",
+      "value": 0.052604,
+      "unit": "ratio",
+      "source_files": [
+        "geometry/public_space.geojson",
+        "geometry/site_boundary.geojson"
+      ],
+      "formula": "public_space_area_sqm / site_area_sqm",
+      "confidence": "medium",
+      "assumptions": [
+        "provisional boundary 精度限制:官方红线公布后需重算"
+      ]
+    },
+    "building_footprint_area_sqm": {
+      "status": "known",
+      "value": 255819.996,
+      "unit": "sqm",
+      "source_files": [
+        "geometry/buildings.geojson"
+      ],
+      "formula": "EPSG:4548 area(union(buildings))",
+      "confidence": "medium",
+      "assumptions": [
+        "建筑基底仅表达更新/新建项目概念布局,不含全部现状建筑"
+      ]
+    },
+    "building_density": {
+      "status": "known",
+      "value": 0.022415,
+      "unit": "ratio",
+      "source_files": [
+        "geometry/buildings.geojson",
+        "geometry/site_boundary.geojson"
+      ],
+      "formula": "building_footprint_area_sqm / site_area_sqm",
+      "confidence": "medium",
+      "assumptions": [
+        "仅统计方案更新/新建项目基底,非全带现状建筑密度"
+      ]
+    },
+    "renewal_total_floor_area_sqm": {
+      "status": "known",
+      "value": 2106512.0,
+      "unit": "sqm",
+      "source_files": [
+        "geometry/buildings.geojson"
+      ],
+      "formula": "sum(footprint_area * floors)",
+      "confidence": "medium",
+      "assumptions": [
+        "概念层数假设:研发9层/商业12层/居住6层/教育5层/文化3层/服务4层"
+      ]
+    },
+    "road_centerline_length_m": {
+      "status": "known",
+      "value": 39708.9,
+      "unit": "m",
+      "source_files": [
+        "geometry/roads.geojson"
+      ],
+      "formula": "sum(length(road_centerlines)) in EPSG:4548",
+      "confidence": "medium",
+      "assumptions": [
+        "provisional boundary 精度限制:官方红线公布后需重算"
+      ]
+    },
+    "land_use_research_area_sqm": {
+      "status": "known",
+      "value": 3020319.046,
+      "unit": "sqm",
+      "source_files": [
+        "geometry/land_use.geojson"
+      ],
+      "formula": "sum(area(land_use where code=0802))",
+      "confidence": "medium",
+      "assumptions": [
+        "provisional boundary 精度限制:官方红线公布后需重算"
+      ]
+    },
+    "land_use_residential_area_sqm": {
+      "status": "known",
+      "value": 1892714.432,
+      "unit": "sqm",
+      "source_files": [
+        "geometry/land_use.geojson"
+      ],
+      "formula": "sum(area(land_use where code=0701))",
+      "confidence": "medium",
+      "assumptions": [
+        "provisional boundary 精度限制:官方红线公布后需重算"
+      ]
+    },
+    "land_use_commercial_area_sqm": {
+      "status": "known",
+      "value": 1966083.014,
+      "unit": "sqm",
+      "source_files": [
+        "geometry/land_use.geojson"
+      ],
+      "formula": "sum(area(land_use where code=05))",
+      "confidence": "medium",
+      "assumptions": [
+        "provisional boundary 精度限制:官方红线公布后需重算"
+      ]
+    },
+    "land_use_education_area_sqm": {
+      "status": "known",
+      "value": 1228621.097,
+      "unit": "sqm",
+      "source_files": [
+        "geometry/land_use.geojson"
+      ],
+      "formula": "sum(area(land_use where code=0804))",
+      "confidence": "medium",
+      "assumptions": [
+        "provisional boundary 精度限制:官方红线公布后需重算"
+      ]
+    },
+    "land_use_reserved_area_sqm": {
+      "status": "known",
+      "value": 433412.07,
+      "unit": "sqm",
+      "source_files": [
+        "geometry/land_use.geojson"
+      ],
+      "formula": "sum(area(land_use where code=16))",
+      "confidence": "medium",
+      "assumptions": [
+        "provisional boundary 精度限制:官方红线公布后需重算"
+      ]
+    },
+    "phase1_area_sqm": {
+      "status": "known",
+      "value": 2751879.885,
+      "unit": "sqm",
+      "source_files": [
+        "geometry/phasing.geojson"
+      ],
+      "formula": "EPSG:4548 area(PHASE-1)",
+      "confidence": "medium",
+      "assumptions": [
+        "provisional boundary 精度限制:官方红线公布后需重算"
+      ]
+    },
+    "phase2_area_sqm": {
+      "status": "known",
+      "value": 4737927.387,
+      "unit": "sqm",
+      "source_files": [
+        "geometry/phasing.geojson"
+      ],
+      "formula": "EPSG:4548 area(PHASE-2)",
+      "confidence": "medium",
+      "assumptions": [
+        "provisional boundary 精度限制:官方红线公布后需重算"
+      ]
+    },
+    "phase3_area_sqm": {
+      "status": "known",
+      "value": 3923018.113,
+      "unit": "sqm",
+      "source_files": [
+        "geometry/phasing.geojson"
+      ],
+      "formula": "EPSG:4548 area(PHASE-3)",
+      "confidence": "medium",
+      "assumptions": [
+        "provisional boundary 精度限制:官方红线公布后需重算"
+      ]
+    },
+    "key_area_count": {
+      "status": "known",
+      "value": 3,
+      "unit": "count",
+      "source_files": [
+        "geometry/key_areas.geojson"
+      ],
+      "formula": "count(KEY_AREA features)",
+      "confidence": "high",
+      "assumptions": []
+    },
+    "scenario_card_count": {
+      "status": "known",
+      "value": 12,
+      "unit": "count",
+      "source_files": [
+        "proposal.md"
+      ],
+      "formula": "count(AI场景卡, proposal.md 场景章节)",
+      "confidence": "high",
+      "assumptions": []
+    },
+    "industry_test_scenario_count": {
+      "status": "known",
+      "value": 3,
+      "unit": "count",
+      "source_files": [
+        "proposal.md"
+      ],
+      "formula": "count(产业测试验证场景, proposal.md)",
+      "confidence": "high",
+      "assumptions": []
+    },
+    "persona_count": {
+      "status": "known",
+      "value": 6,
+      "unit": "count",
+      "source_files": [
+        "proposal.md"
+      ],
+      "formula": "count(用户画像, proposal.md)",
+      "confidence": "high",
+      "assumptions": []
+    },
+    "ai_landmark_count": {
+      "status": "known",
+      "value": 4,
+      "unit": "count",
+      "source_files": [
+        "proposal.md",
+        "geometry/public_space.geojson"
+      ],
+      "formula": "count(AI朝圣地标/荣誉展示节点)",
+      "confidence": "high",
+      "assumptions": []
+    },
+    "renewal_project_count": {
+      "status": "known",
+      "value": 14,
+      "unit": "count",
+      "source_files": [
+        "proposal.md",
+        "geometry/phasing.geojson"
+      ],
+      "formula": "count(更新项目清单条目, proposal.md)",
+      "confidence": "high",
+      "assumptions": []
+    },
+    "stitch_street_count": {
+      "status": "known",
+      "value": 7,
+      "unit": "count",
+      "source_files": [
+        "geometry/roads.geojson"
+      ],
+      "formula": "count(roads where road_class=secondary and 东西向缝合街)",
+      "confidence": "high",
+      "assumptions": []
+    },
+    "non_ai_task_completion_target_ratio": {
+      "status": "unknown",
+      "value": null,
+      "unit": "ratio",
+      "source_files": [
+        "visual/assets/seb-adoption.json",
+        "proposal.md"
+      ],
+      "formula": "count(K0-K9 关键任务 completed with AI switched off) / count(K0-K9 关键任务 attempted with AI switched off); 分母须同时报告完成、撤回、技术故障、其他非完成四类,删除任一类该次测量作废",
+      "confidence": "unknown",
+      "assumptions": [
+        "设计目标值 1.0(十驿全部关键任务在 AI 关闭后仍可完成);目标值非承诺,亦非测量结果。",
+        "本包无任何一处节点在运行(gate_id 全部 G0),无实测样本,故 status 保持 unknown。",
+        "分母完整性口径取自 SEB v0.5.0 评分口径组件的公开条文,本包未采用该组件的评分与判定规则。"
+      ],
+      "reason": "AI 关闭后任务完成率须由真实试点测量,本包全部场景证据等级停留 G0-G2,现场运营验证为零;在试点授权与运营主体落实前不产生任何数值。",
+      "required_for_formal_submission": false
+    },
+    "no_login_task_completion_target_ratio": {
+      "status": "unknown",
+      "value": null,
+      "unit": "ratio",
+      "source_files": [
+        "visual/assets/seb-adoption.json",
+        "proposal.md"
+      ],
+      "formula": "count(关键任务 completed without any account or personal identifier) / count(关键任务 attempted without any account or personal identifier); 分母四类非完成原因须一并报告",
+      "confidence": "unknown",
+      "assumptions": [
+        "设计目标值 1.0(十驿关键任务均不以账户、实名或个人标识为前置);目标值非承诺。",
+        "本包场景卡已声明数据最小化与不采集人脸,但该声明未经现场测量验证。",
+        "无实测样本,status 保持 unknown。"
+      ],
+      "reason": "无登录完成率须在真实服务点位测量,本包无运行中节点,不产生数值。",
+      "required_for_formal_submission": false
+    },
+    "equity_access_burden_gap_target_minutes": {
+      "status": "unknown",
+      "value": null,
+      "unit": "minutes",
+      "source_files": [
+        "visual/assets/seb-adoption.json",
+        "proposal.md"
+      ],
+      "formula": "median(完成同一关键任务耗时 | 非智能路径) - median(完成同一关键任务耗时 | AI 路径); 按画像分组分别报告,不取全体合并中位数",
+      "confidence": "unknown",
+      "assumptions": [
+        "设计目标值 ≤10 分钟(同一关键任务,非智能路径相对 AI 路径的额外耗时上限);目标值非承诺。",
+        "按六类画像分组报告,合并中位数会掩盖长者与无智能手机使用者的实际负担。",
+        "无实测样本,status 保持 unknown。"
+      ],
+      "reason": "公平负担差须由参与式测试测得,本包尚无居民、长者、障碍人士与一线运营人员的参与式核验结果。",
+      "required_for_formal_submission": false
+    },
+    "floor_area_ratio": {
+      "status": "unknown",
+      "value": null,
+      "unit": "ratio",
+      "source_files": [],
+      "formula": "pending official regulatory controls",
+      "confidence": "unknown",
+      "assumptions": [],
+      "reason": "官方控规容积率等控制指标未随征集资料公布;方案仅给出概念强度分区,待官方条件补齐后测算。",
+      "required_for_formal_submission": true
+    }
+  }
+}
